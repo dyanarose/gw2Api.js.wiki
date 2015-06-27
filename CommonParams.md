@@ -1,7 +1,6 @@
 # CommonParams
 
-Properties
-
+## Properties
 <table>
 <theader>
 <tr><th>name</th><th>description</th></tr>
