@@ -1,1 +1,58 @@
-Welcome to the gw2Api.js wiki!
+# Welcome to the gw2Api.js wiki!
+
+Basic syntax:
+```
+var ep = gw2Api.endpoints.<code>,
+    params = ep.getParameters();
+params.page = 0;
+ep.get(params).then(function(response){
+  var data, headers;
+  data = response.data;
+  headers = response.headers;
+};
+
+```
+Available Endpoints:
+<table>
+<thead>
+<tr><th>code</th><th>authenticated</th><th>parameters</th></tr>
+</thead>
+<tbody>
+<tr><td>account.url</td><td>true</td><td>CommonParams</td></tr>
+<tr><td>account.bank.url</td><td>true</td><td>CommonParams</td></tr>
+<tr><td>account.materials.url</td><td>true</td><td>CommonParams</td></tr>
+<tr><td>build.url</td><td>false</td><td>CommonParams</td></tr>
+<tr><td>characters.url</td><td>true</td><td>IdsParams</td></tr>
+<tr><td>characters.inventory.url</td><td>true</td><td>CharacterParams</td></tr>
+<tr><td>characters.equipment.url</td><td>true</td><td>CharacterParams</td></tr>
+<tr><td>colors.url</td><td>false</td><td>IdsParams</td></tr>
+<tr><td>commerce.exchange.url</td><td>false</td><td>CommonParams</td></tr>
+<tr><td>commerce.exchange.coins.url</td><td>false</td><td>QuantityParams</td></tr>
+<tr><td>commerce.exchange.gems.url</td><td>false</td><td>QuantityParams</td></tr>
+<tr><td>commerce.listings.url</td><td>false</td><td>IdsParams</td></tr>
+<tr><td>commerce.prices.url</td><td>false</td><td>IdsParams</td></tr>
+<tr><td>commerce.transactions.url</td><td>true</td><td>CommonParams</td></tr>
+<tr><td>commerce.transactions.current.url</td><td>true</td><td>CommonParams</td></tr>
+<tr><td>commerce.transactions.current.buy.url</td><td>true</td><td>CommonParams</td></tr>
+<tr><td>commerce.transactions.current.sell.url</td><td>true</td><td>CommonParams</td></tr>
+<tr><td>commerce.transactions.history.url</td><td>true</td><td>CommonParams</td></tr>
+<tr><td>commerce.transactions.history.buy.url</td><td>true</td><td>CommonParams</td></tr>
+<tr><td>commerce.transactions.history.sell.url</td><td>true</td><td>CommonParams</td></tr>
+<tr><td>continents.url</td><td>false</td><td>IdsParams</td></tr>
+<tr><td>floors.url</td><td>false</td><td>FloorParams</td></tr>
+<tr><td>regions.url</td><td>false</td><td>RegionParams</td></tr>
+<tr><td>maps.url</td><td>false</td><td>MapParams</td></tr>
+<tr><td>sectors.url</td><td>false</td><td>SectorParams</td></tr>
+<tr><td>pois.url</td><td>false</td><td>PoiParams</td></tr>
+<tr><td>tasks.url</td><td>false</td><td>TaskParams</td></tr>
+<tr><td>files.url</td><td>false</td><td>IdsParams</td></tr>
+<tr><td>items.url</td><td>false</td><td>IdsParams</td></tr>
+<tr><td>materials.url</td><td>false</td><td>IdsParams</td></tr>
+<tr><td>quaggans.url</td><td>false</td><td>IdsParams</td></tr>
+<tr><td>recipes.url</td><td>false</td><td>IdsParams</td></tr>
+<tr><td>recipes.search.url</td><td>false</td><td>RecipeSearchParams</td></tr>
+<tr><td>skins.url</td><td>false</td><td>IdsParams</td></tr>
+<tr><td>tokenInfo.url</td><td>true</td><td>CommonParams</td></tr>
+<tr><td>worlds.url</td><td>false</td><td>IdsParams</td></tr>
+</tbody>
+</table>
