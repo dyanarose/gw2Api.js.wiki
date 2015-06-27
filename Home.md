@@ -18,26 +18,26 @@ Available Endpoints:
 <tr><th>code</th><th>authenticated</th><th>parameters</th></tr>
 </thead>
 <tbody>
-<tr><td>account.url</td><td>true</td><td>[CommonParams](https://github.com/dyanarose/gw2Api.js/wiki/CommonParams)</td></tr>
-<tr><td>account.bank.url</td><td>true</td><td>[CommonParams](https://github.com/dyanarose/gw2Api.js/wiki/CommonParams)</td></tr>
-<tr><td>account.materials.url</td><td>true</td><td>[CommonParams](https://github.com/dyanarose/gw2Api.js/wiki/CommonParams)</td></tr>
-<tr><td>build.url</td><td>false</td><td>[CommonParams](https://github.com/dyanarose/gw2Api.js/wiki/CommonParams)</td></tr>
+<tr><td>account.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
+<tr><td>account.bank.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
+<tr><td>account.materials.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
+<tr><td>build.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
 <tr><td>characters.url</td><td>true</td><td>IdsParams</td></tr>
 <tr><td>characters.inventory.url</td><td>true</td><td>CharacterParams</td></tr>
 <tr><td>characters.equipment.url</td><td>true</td><td>CharacterParams</td></tr>
 <tr><td>colors.url</td><td>false</td><td>IdsParams</td></tr>
-<tr><td>commerce.exchange.url</td><td>false</td><td>[CommonParams](https://github.com/dyanarose/gw2Api.js/wiki/CommonParams)</td></tr>
+<tr><td>commerce.exchange.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
 <tr><td>commerce.exchange.coins.url</td><td>false</td><td>QuantityParams</td></tr>
 <tr><td>commerce.exchange.gems.url</td><td>false</td><td>QuantityParams</td></tr>
 <tr><td>commerce.listings.url</td><td>false</td><td>IdsParams</td></tr>
 <tr><td>commerce.prices.url</td><td>false</td><td>IdsParams</td></tr>
-<tr><td>commerce.transactions.url</td><td>true</td><td>[CommonParams](https://github.com/dyanarose/gw2Api.js/wiki/CommonParams)</td></tr>
-<tr><td>commerce.transactions.current.url</td><td>true</td><td>[CommonParams](https://github.com/dyanarose/gw2Api.js/wiki/CommonParams)</td></tr>
-<tr><td>commerce.transactions.current.buy.url</td><td>true</td><td>[CommonParams](https://github.com/dyanarose/gw2Api.js/wiki/CommonParams)</td></tr>
-<tr><td>commerce.transactions.current.sell.url</td><td>true</td><td>[CommonParams](https://github.com/dyanarose/gw2Api.js/wiki/CommonParams)</td></tr>
-<tr><td>commerce.transactions.history.url</td><td>true</td><td>[CommonParams](https://github.com/dyanarose/gw2Api.js/wiki/CommonParams)</td></tr>
-<tr><td>commerce.transactions.history.buy.url</td><td>true</td><td>[CommonParams](https://github.com/dyanarose/gw2Api.js/wiki/CommonParams)</td></tr>
-<tr><td>commerce.transactions.history.sell.url</td><td>true</td><td>[CommonParams](https://github.com/dyanarose/gw2Api.js/wiki/CommonParams)</td></tr>
+<tr><td>commerce.transactions.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
+<tr><td>commerce.transactions.current.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
+<tr><td>commerce.transactions.current.buy.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
+<tr><td>commerce.transactions.current.sell.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
+<tr><td>commerce.transactions.history.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
+<tr><td>commerce.transactions.history.buy.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
+<tr><td>commerce.transactions.history.sell.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
 <tr><td>continents.url</td><td>false</td><td>IdsParams</td></tr>
 <tr><td>floors.url</td><td>false</td><td>FloorParams</td></tr>
 <tr><td>regions.url</td><td>false</td><td>RegionParams</td></tr>
@@ -52,7 +52,7 @@ Available Endpoints:
 <tr><td>recipes.url</td><td>false</td><td>IdsParams</td></tr>
 <tr><td>recipes.search.url</td><td>false</td><td>RecipeSearchParams</td></tr>
 <tr><td>skins.url</td><td>false</td><td>IdsParams</td></tr>
-<tr><td>tokenInfo.url</td><td>true</td><td>[CommonParams](https://github.com/dyanarose/gw2Api.js/wiki/CommonParams)</td></tr>
+<tr><td>tokenInfo.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
 <tr><td>worlds.url</td><td>false</td><td>IdsParams</td></tr>
 </tbody>
 </table>
