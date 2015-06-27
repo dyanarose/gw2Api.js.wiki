@@ -1,5 +1,3 @@
-# CharacterParams
-
 ## Inherits from
 [IdParams](https://github.com/dyanarose/gw2Api.js/wiki/IdParams)
 

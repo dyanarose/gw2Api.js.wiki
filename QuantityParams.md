@@ -1,5 +1,3 @@
-# QuantityParams
-
 ## Inherits from
 [CommonParams](https://github.com/dyanarose/gw2Api.js/wiki/CommonParams)
 

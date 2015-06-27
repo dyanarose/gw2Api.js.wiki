@@ -1,5 +1,3 @@
-# CommonParams
-
 ## Properties
 <table>
 <theader>

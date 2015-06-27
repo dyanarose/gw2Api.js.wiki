@@ -39,18 +39,18 @@ Available Endpoints:
 <tr><td>commerce.transactions.history.buy.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
 <tr><td>commerce.transactions.history.sell.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
 <tr><td>continents.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/IdsParams">IdsParams</a></td></tr>
-<tr><td>floors.url</td><td>false</td><td>FloorParams</td></tr>
-<tr><td>regions.url</td><td>false</td><td>RegionParams</td></tr>
-<tr><td>maps.url</td><td>false</td><td>MapParams</td></tr>
-<tr><td>sectors.url</td><td>false</td><td>SectorParams</td></tr>
-<tr><td>pois.url</td><td>false</td><td>PoiParams</td></tr>
-<tr><td>tasks.url</td><td>false</td><td>TaskParams</td></tr>
+<tr><td>floors.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/FloorParams">FloorParams</a></td></tr>
+<tr><td>regions.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/RegionParams">RegionParams</a></td></tr>
+<tr><td>maps.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/MapParams">MapParams</a></td></tr>
+<tr><td>sectors.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/SectorParams">SectorParams</a></td></tr>
+<tr><td>pois.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/PoiParams">PoiParams</a></td></tr>
+<tr><td>tasks.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/TaskParams">TaskParams</a></td></tr>
 <tr><td>files.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/IdsParams">IdsParams</a></td></tr>
 <tr><td>items.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/IdsParams">IdsParams</a></td></tr>
 <tr><td>materials.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/IdsParams">IdsParams</a></td></tr>
 <tr><td>quaggans.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/IdsParams">IdsParams</a></td></tr>
 <tr><td>recipes.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/IdsParams">IdsParams</a></td></tr>
-<tr><td>recipes.search.url</td><td>false</td><td>RecipeSearchParams</td></tr>
+<tr><td>recipes.search.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/RecipeSearchParams">RecipeSearchParams</a></td></tr>
 <tr><td>skins.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/IdsParams">IdsParams</a></td></tr>
 <tr><td>tokenInfo.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
 <tr><td>worlds.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/IdsParams">IdsParams</a></td></tr>
