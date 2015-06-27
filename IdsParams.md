@@ -1,7 +1,7 @@
 # IdsParams
 
 ## Inherits from
-[CommonParams](https://github.com/dyanarose/gw2Api.js/wiki/CommonParams)
+[IdParams](https://github.com/dyanarose/gw2Api.js/wiki/IdParams)
 
 ## Properties
 
@@ -11,7 +11,6 @@ if both id and ids are set, the Guild Wars 2 API gives precedence to id.
 <tr><th>name</th><th>description</th></tr>
 </theader>
 <tbody>
-<tr><td>id</td><td><i>optional</i> a single value</td></tr>
 <tr><td>ids</td><td><i>optional</i> a single value or array</td></tr>
 </tbody>
 </table>

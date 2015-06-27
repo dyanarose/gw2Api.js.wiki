@@ -23,12 +23,12 @@ Available Endpoints:
 <tr><td>account.materials.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
 <tr><td>build.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
 <tr><td>characters.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/IdsParams">IdsParams</a></td></tr>
-<tr><td>characters.inventory.url</td><td>true</td><td>CharacterParams</td></tr>
-<tr><td>characters.equipment.url</td><td>true</td><td>CharacterParams</td></tr>
+<tr><td>characters.inventory.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CharacterParams">CharacterParams</a></td></tr>
+<tr><td>characters.equipment.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CharacterParams">CharacterParams</a></td></tr>
 <tr><td>colors.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/IdsParams">IdsParams</a></td></tr>
 <tr><td>commerce.exchange.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
-<tr><td>commerce.exchange.coins.url</td><td>false</td><td>QuantityParams</td></tr>
-<tr><td>commerce.exchange.gems.url</td><td>false</td><td>QuantityParams</td></tr>
+<tr><td>commerce.exchange.coins.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/QuantityParams">QuantityParams</a></td></tr>
+<tr><td>commerce.exchange.gems.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/QuantityParams">QuantityParams</a></td></tr>
 <tr><td>commerce.listings.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/IdsParams">IdsParams</a></td></tr>
 <tr><td>commerce.prices.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/IdsParams">IdsParams</a></td></tr>
 <tr><td>commerce.transactions.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/CommonParams">CommonParams</a></td></tr>
