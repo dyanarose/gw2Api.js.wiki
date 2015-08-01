@@ -51,8 +51,10 @@ Available Endpoints:
 <tr><td>quaggans.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/IdsParams">IdsParams</a></td></tr>
 <tr><td>recipes.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/IdsParams">IdsParams</a></td></tr>
 <tr><td>recipes.search.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/RecipeSearchParams">RecipeSearchParams</a></td></tr>
+<tr><td>specializations.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/IdsParams">IdsParams</a></td></tr>
 <tr><td>skins.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/IdsParams">IdsParams</a></td></tr>
 <tr><td>tokenInfo.url</td><td>true</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/AuthParams">AuthParams</a></td></tr>
+<tr><td>traits.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/IdsParams">IdsParams</a></td></tr>
 <tr><td>worlds.url</td><td>false</td><td><a href="https://github.com/dyanarose/gw2Api.js/wiki/IdsParams">IdsParams</a></td></tr>
 </tbody>
 </table>
